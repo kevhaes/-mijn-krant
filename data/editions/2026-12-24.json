@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-24",
+  "sections": [
+    {
+      "name": "Barcelona",
+      "items": [
+        {
+          "tag": "Toerisme & wonen",
+          "title": "Barcelona verhoogt belastingdruk op toeristische appartementen",
+          "intro": "De gemeenteraad heeft de fiscale regels voor 2027 definitief goedgekeurd. Eigenaars met één toeristische verhuurwoning krijgen een toeslag van 50% op de onroerendezaakbelasting; bij twee of drie woningen loopt die op tot 100%, en bij vier of meer tot 150%. Van de 10.627 actieve vergunningen vallen er 6.077 in die hoogste categorie. De stad wil zo de druk van toeristische verhuur verminderen.",
+          "source": "Ajuntament de Barcelona",
+          "published_at": "23 december 2026",
+          "url": "https://ajuntament.barcelona.cat/premsa/2026/12/23/saprova-definitivament-la-modificacio-de-les-ordenances-fiscals-de-2027/",
+          "vocab": {
+            "term": "l'allotjament turístic",
+            "translation": "toeristische accommodatie",
+            "language": "Catalaans"
+          },
+          "who_is_who": "Jordi Valls is de plaatselijke schepen bevoegd voor economie, huisvesting, financiën en toerisme."
+        },
+        {
+          "tag": "Stadsontwikkeling",
+          "title": "Nieuwe stap richting voltooiing van de Sagrada Família",
+          "intro": "Barcelona en de stichting achter de Sagrada Família richten een institutioneel samenwerkingsverband op om de verdere voltooiing van de basiliek te begeleiden. Het overleg zal onder meer de plannen voor de toegangstrap aan de toekomstige Gloriegevel uitwerken en bekijken hoe bewoners die door het project worden geraakt, kunnen worden opgevangen.",
+          "source": "Catalan News",
+          "published_at": "23 december 2026",
+          "url": "https://www.catalannews.com/embed?+id=catalan-news-iframe-1745452800031",
+          "vocab": {
+            "term": "la façana de la Glòria",
+            "translation": "de Gloriegevel",
+            "language": "Catalaans"
+          },
+          "who_is_who": "Antoni Gaudí was de Catalaanse architect die het ontwerp van de Sagrada Família vormgaf."
+        },
+        {
+          "tag": "Infrastructuur",
+          "title": "Ronda de Dalt krijgt een overkapping in Horta-Guinardó",
+          "intro": "De stad heeft een akkoord aangekondigd om een deel van de Ronda de Dalt te overkappen, tussen de Avinguda Jordà en de Carrer de Can Marcet. De overkapping moet geluidshinder beperken en de omgeving voor buurtbewoners verbeteren. Het project omvat ook werken aan nabijgelegen woongebouwen.",
+          "source": "Ajuntament de Barcelona — Info Barcelona",
+          "published_at": "23 december 2026",
+          "url": "https://www.barcelona.cat/infobarcelona/en/cerca/lameva.barcelona.cat/www.barcelona.cat/barcelona.cat/plaviure?from=0",
+          "vocab": {
+            "term": "la cobertura",
+            "translation": "de overkapping",
+            "language": "Catalaans"
+          },
+          "who_is_who": "De Ronda de Dalt is de noordelijke ringweg van Barcelona."
+        }
+      ]
+    },
+    {
+      "name": "Catalonië",
+      "items": [
+        {
+          "tag": "Mobiliteit & veiligheid",
+          "title": "Onderzoek: sinkhole in Putxet gelinkt aan graafwerken voor metrolijn L9",
+          "intro": "De Catalaanse regering zegt dat de verzakking in de wijk Putxet op 7 juli ontstond doordat bij de aanleg van de L9-metro te veel grond werd weggehaald. Ook de complexe bodem en het verkeerd interpreteren van meetgegevens speelden mee. Van de 87 getroffen woningen zijn er 69 opnieuw vrijgegeven. De regering verwacht tegen eind februari of begin maart meer duidelijkheid te geven over de terugkeer van de overige bewoners.",
+          "source": "Catalan News",
+          "published_at": "23 december 2026",
+          "url": "https://www.catalannews.com/society-science/item/putxet-metro-sinkhole-caused-by-excessive-excavation-and-monitoring-failures-catalan-government-says",
+          "vocab": {
+            "term": "l'esvoranc",
+            "translation": "het zinkgat / de verzakking",
+            "language": "Catalaans"
+          },
+          "who_is_who": "Sílvia Paneque is de Catalaanse minister bevoegd voor territorium en mobiliteit."
+        },
+        {
+          "tag": "Tragisch ongeval",
+          "title": "Drie doden bij helikoptercrash tijdens lawinecontrole in de Pyreneeën",
+          "intro": "Een piloot en twee medewerksters van het lawinevoorspellingscentrum van de Aran-vallei zijn omgekomen bij een helikopterongeval in de omgeving van La Peülla, in de Pallars Sobirà. Het team was bezig met preventieve lawinecontrole. De Mossos d'Esquadra onderzoeken de oorzaak. De Aranese overheid kondigde een officiële dag van rouw af.",
+          "source": "3Cat",
+          "published_at": "23 december 2026",
+          "url": "https://www.3cat.cat/3catinfo/sestavella-un-helicopter-de-control-dallaus-amb-tres-persones-a-bord-a-la-peulla-al-pallars-sobira/noticia-amp/3446794/",
+          "vocab": {
+            "term": "l'allau",
+            "translation": "de lawine",
+            "language": "Catalaans"
+          },
+          "who_is_who": "Het Conselh Generau d'Aran is de eigen bestuursinstelling van de Aran-vallei."
+        },
+        {
+          "tag": "Politiek & justitie",
+          "title": "Rechter opent onderzoek naar uitspraken van Badalona's burgemeester Albiol",
+          "intro": "Een rechtbank in Badalona heeft een klacht van Guanyem Badalona en de CUP tegen burgemeester Xavier García Albiol ontvankelijk verklaard. De klacht stelt dat zijn publieke uitspraken migranten en mensen zonder woning herhaaldelijk met criminaliteit in verband brengen. De rechter vraagt de Mossos d'Esquadra om zijn publieke communicatie te analyseren. Er is nog geen uitspraak over schuld en Albiol is op dit moment niet formeel als verdachte gehoord.",
+          "source": "elDiario.es",
+          "published_at": "24 december 2026",
+          "url": "https://www.eldiario.es/catalunya/jueza-badalona-investiga-albiol-declaraciones-migrantes-b9_1_13757634.html",
+          "vocab": {
+            "term": "la querella",
+            "translation": "de strafklacht",
+            "language": "Spaans"
+          },
+          "who_is_who": "Xavier García Albiol is burgemeester van Badalona en politicus van de Partido Popular."
+        }
+      ]
+    },
+    {
+      "name": "Spanje",
+      "items": [
+        {
+          "tag": "Politiek",
+          "title": "PP en Vox krijgen meerderheid in het bestuur van het Spaanse Congres",
+          "intro": "De nieuwe legislatuur is begonnen met een machtsverschuiving in het parlement. PP-kandidate Cayetana Álvarez de Toledo werd met 186 stemmen verkozen tot voorzitter van het Congres, dankzij steun van Vox en UPN. PP en Vox bezetten samen vijf van de negen plaatsen in het bestuursorgaan. ERC krijgt voor het eerst in lange tijd opnieuw een vertegenwoordiger. De onderhandelingen over een mogelijke coalitieregering lopen intussen verder.",
+          "source": "Catalan News",
+          "published_at": "23 december 2026",
+          "url": "https://www.catalannews.com/politics/item/pp-and-vox-secure-control-of-spanish-congress-as-new-parliamentary-term-begins",
+          "vocab": {
+            "term": "la Mesa del Congreso",
+            "translation": "het bestuursorgaan van het Congres",
+            "language": "Spaans"
+          },
+          "who_is_who": "Cayetana Álvarez de Toledo is een parlementslid van de Partido Popular en sinds 23 december voorzitter van het Congres."
+        },
+        {
+          "tag": "Cultuur & politiek",
+          "title": "Spanje trekt zich voor tweede jaar op rij terug uit Eurovisiesongfestival",
+          "intro": "De Spaanse openbare omroep RTVE heeft beslist niet deel te nemen aan Eurovisie 2027. De omroep protesteert tegen de deelname van Israël en vindt dat de hervormingen van organisator EBU onvoldoende antwoord bieden op de bezwaren. Het festival vindt in mei plaats in de Bulgaarse stad Burgas. De beslissing betekent niet automatisch dat Spaanse kijkers niet mogen stemmen; de precieze stemregels zijn nog niet volledig bekendgemaakt.",
+          "source": "RTVE",
+          "published_at": "23 december 2026",
+          "url": "https://www.rtve.es/noticias/20261223/espana-no-participara-eurovision-2027-preguntas-respuestas/17372601.shtml",
+          "vocab": {
+            "term": "retirarse del certamen",
+            "translation": "zich terugtrekken uit de wedstrijd",
+            "language": "Spaans"
+          },
+          "who_is_who": "RTVE is de Spaanse publieke radio- en televisieomroep."
+        }
+      ]
+    },
+    {
+      "name": "Sport & vrije tijd",
+      "items": [
+        {
+          "tag": "Voetbal",
+          "title": "Cristiano Ronaldo komt op 992 carrièredoelpunten",
+          "intro": "Al Nassr heeft de Saudi Super Cup gewonnen na een 3-1-zege tegen Al Ahli. Ronaldo scoorde vanaf de stip en bracht zijn officiële carrièretotaal daarmee op 992 doelpunten: nog acht verwijderd van de historische grens van 1.000. Voor de Portugese aanvaller is het bovendien zijn eerste Saudi Super Cup. De ploeg won de finale na een comeback en een laat doelpunt van Sadio Mané.",
+          "source": "talkSPORT",
+          "published_at": "24 december 2026",
+          "url": "https://talksport.com/football/4786485/cristiano-ronaldo-closes-on-goal-milestone-win-trophy/",
+          "vocab": {
+            "term": "el título",
+            "translation": "de titel / de trofee",
+            "language": "Spaans"
+          },
+          "who_is_who": "Cristiano Ronaldo is de Portugese aanvaller van Al Nassr; Sadio Mané is zijn Senegalese ploeggenoot."
+        },
+        {
+          "tag": "FC Barcelona",
+          "title": "Marc Bernal staat voor contractverlenging tot 2031",
+          "intro": "FC Barcelona heeft volgens de berichtgeving een akkoord bereikt om het contract van middenvelder Marc Bernal te verlengen tot juni 2031. De formele ondertekening wordt binnenkort verwacht. Ook rond de selectie is er nieuws: Gerard Martín mist de volgende competitiewedstrijd tegen Espanyol door een schorsing. Fermín López sluit 2026 af met sterke cijfers: 18 doelpunten en 21 assists voor de club.",
+          "source": "Barça Blaugranes",
+          "published_at": "24 december 2026",
+          "url": "https://www.barcablaugranes.com/barcelona-news/141711/fc-barcelona-news-24-december-2026-marc-bernal-agrees-contract-extension-luis-enrique-hansi-flick",
+          "vocab": {
+            "term": "la renovación",
+            "translation": "de contractverlenging",
+            "language": "Spaans"
+          },
+          "who_is_who": "Marc Bernal is een jonge middenvelder uit de jeugdopleiding van FC Barcelona."
+        }
+      ]
+    },
+    {
+      "name": "🎭 Showbizz",
+      "items": [
+        {
+          "tag": "Muziek",
+          "title": "Benidorm Fest gaat door, ook zonder Spaanse Eurovisie-deelname",
+          "intro": "RTVE houdt vast aan Benidorm Fest 2027, ondanks de beslissing om niet naar Eurovisie te gaan. De zesde editie staat gepland van 23 tot en met 30 januari en telt 18 kandidaten. De halve finales vinden plaats op 26 en 28 januari, de finale op 30 januari. Het festival krijgt zo nadrukkelijker een eigen rol als podium voor Spaanse artiesten en nieuwe muziek.",
+          "source": "RTVE",
+          "published_at": "23 december 2026",
+          "url": "https://www.rtve.es/noticias/20261223/espana-no-participara-eurovision-2027-preguntas-respuestas/17372601.shtml",
+          "vocab": {
+            "term": "la candidatura",
+            "translation": "de inzending / kandidaat",
+            "language": "Spaans"
+          },
+          "who_is_who": "Benidorm Fest is het door RTVE georganiseerde Spaanse muziekfestival dat eerder de Eurovisie-inzending selecteerde."
+        },
+        {
+          "tag": "Kerst & cultuur",
+          "title": "Bethlehem viert kerstavond opnieuw met publieke festiviteiten",
+          "intro": "Duizenden mensen verzamelden op kerstavond op het Kribbeplein in Bethlehem. Na jaren waarin de kerstvieringen door de oorlog en de instorting van het toerisme werden geschrapt of sterk beperkt, waren er opnieuw versieringen, optochten en families op straat. De sfeer is hoopvoller, maar de economische en humanitaire situatie in de regio blijft precair.",
+          "source": "Associated Press",
+          "published_at": "24 december 2026",
+          "url": "https://apnews.com/article/33ce245cdd17082c8544603ff3b6232a",
+          "vocab": {
+            "term": "la vigilia de Navidad",
+            "translation": "kerstavond",
+            "language": "Spaans"
+          },
+          "who_is_who": "Bethlehem is de stad op de Westelijke Jordaanoever die volgens de christelijke traditie de geboorteplaats van Jezus is."
+        }
+      ]
+    }
+  ],
+  "notes": "Kersteditie. De nieuwsselectie is gebaseerd op beschikbare berichtgeving van 23 en 24 december 2026. Bij lopende onderzoeken en politieke onderhandelingen gaat het om voorlopige informatie; beschuldigingen zijn geen bewezen feiten."
+}
