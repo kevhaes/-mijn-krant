@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172b3a"><title>Mijn Krant — Barcelona, Catalonië & Spanje</title>
+<style>
+:root{--ink:#172b3a;--muted:#667782;--paper:#f7f5ef;--card:#fff;--line:#e4e0d6;--accent:#b54832}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:var(--ink);color:#fff;padding:26px 18px 20px} .wrap{max-width:920px;margin:auto}
+.kicker{text-transform:uppercase;letter-spacing:.16em;font-size:11px;color:#c8d4dc}h1{font:700 clamp(32px,7vw,54px)/1 Georgia,serif;margin:8px 0}
+.sub{color:#d8e0e5;margin:8px 0 16px}.timer{display:inline-flex;gap:8px;align-items:center;border:1px solid #627583;border-radius:99px;padding:6px 12px;font-size:13px;color:#fff}
+main{padding:22px 16px 60px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px;color:var(--muted);font-size:13px}
+button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px 13px;color:var(--ink);font:inherit;cursor:pointer}
+nav{display:flex;gap:8px;overflow:auto;padding:2px 0 14px}nav button{white-space:nowrap}nav button.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+h2{font:700 26px/1.1 Georgia,serif;margin:28px 0 12px;border-bottom:1px solid var(--line);padding-bottom:9px}
+.story{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:17px;margin:10px 0}
+.story h3{font:700 20px/1.25 Georgia,serif;margin:7px 0}.story p{margin:8px 0}.meta{font-size:12px;color:var(--muted)}.tag{display:inline-block;font-size:11px;text-transform:uppercase;letter-spacing:.06em;font-weight:700;color:var(--accent)}
+a{color:#9a3828;text-decoration-thickness:1px;text-underline-offset:3px}.vocab{font-size:13px;color:#465b68;margin-top:12px}.who{font-size:13px;color:#465b68;margin-top:8px}
+.notice{background:#fff;border:1px dashed #c9c1b2;padding:18px;border-radius:12px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:22px 16px;color:var(--muted);font-size:12px}
+@media(min-width:700px){.story{padding:20px 22px}.story h3{font-size:22px}}
+</style></head>
+<body>
+<header><div class="wrap"><div class="kicker">De dagelijkse selectie</div><h1>Mijn Krant</h1><div class="sub">Barcelona · Catalonië · Spanje</div><div class="timer">⏱ Volgende editie over <strong id="countdown">—</strong></div></div></header>
+<main class="wrap"><div class="toolbar"><span id="edition-date">Edities laden…</span><button id="refresh">↻ Vernieuwen</button></div><nav id="nav" aria-label="Edities"></nav><div id="content"><div class="notice">De krant wordt geladen…</div></div></main>
+<footer><div class="wrap">Mijn Krant · Persoonlijke Nederlandstalige nieuwsselectie. Nieuwslinks openen de oorspronkelijke bron.</div></footer>
+<script>
+const API='https://api.github.com/repos/kevhaes/-mijn-krant/contents/data/editions';
+const names=['Barcelona','Catalonië','Spanje','Sport & vrije tijd','🎭 Showbizz'];
+let editions=[],selected=0;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function dateLabel(s){try{return new Date(s+'T12:00:00').toLocaleDateString('nl-BE',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}catch{return s}}
+function normalize(d){return d.edition||d;}
+function render(){
+ const nav=document.getElementById('nav'),root=document.getElementById('content');
+ nav.innerHTML=editions.map((e,i)=>'<button class="'+(i===selected?'active':'')+'" data-i="'+i+'">'+esc(e.date||e.filename)+'</button>').join('');
+ nav.querySelectorAll('button').forEach(b=>b.onclick=()=>{selected=Number(b.dataset.i);render()});
+ if(!editions.length){root.innerHTML='<div class="notice">Er staan nog geen gepubliceerde edities in het archief. De eerstvolgende dagelijkse editie verschijnt hier zodra ze naar GitHub is geschreven.</div>';document.getElementById('edition-date').textContent='Nog geen editie beschikbaar';return;}
+ const d=normalize(editions[selected]),date=d.date||editions[selected].filename||'';
+ document.getElementById('edition-date').textContent='Editie van '+dateLabel(date);
+ const sections=d.sections||[];
+ let out='';
+ for(const name of names){const sec=sections.find(s=>(s.name||s.title)===name);if(!sec)continue;
+ out+='<h2>'+esc(name)+'</h2>';
+ for(const item of (sec.items||[])){out+='<article class="story"><div class="tag">'+esc(item.tag||'Feit')+'</div><h3>'+esc(item.title)+'</h3><p>'+esc(item.intro||item.summary||'')+'</p><div class="meta">'+(item.source?'Bron: '+esc(item.source):'')+(item.published_at?' · '+esc(item.published_at):'')+'</div>'+(item.url?'<p><a href="'+esc(item.url)+'" target="_blank" rel="noopener">Lees het oorspronkelijke artikel ↗</a></p>':'')+(item.vocab?'<div class="vocab">Woordje: <em>'+esc(item.vocab.term||'')+'</em> — '+esc(item.vocab.translation||'')+(item.vocab.language?' ('+esc(item.vocab.language)+')':'')+'</div>':'')+(item.who_is_who?'<div class="who">👤 Wie is wie: '+esc(item.who_is_who)+'</div>':'')+'</article>';}
+ }
+ if(d.notes)out+='<div class="notice">'+esc(d.notes)+'</div>';
+ root.innerHTML=out||'<div class="notice">Deze editie bevat nog geen herkende rubrieken.</div>';
+}
+async function load(){
+ const root=document.getElementById('content');root.innerHTML='<div class="notice">Edities laden…</div>';
+ try{const r=await fetch(API,{headers:{Accept:'application/vnd.github+json'}});if(!r.ok)throw Error('GitHub antwoordde met '+r.status);const files=await r.json();const jsonFiles=files.filter(f=>f.name.endsWith('.json')).sort((a,b)=>b.name.localeCompare(a.name));editions=await Promise.all(jsonFiles.map(async f=>{const x=await fetch(f.download_url);if(!x.ok)throw Error('Kon '+f.name+' niet lezen');return {...await x.json(),filename:f.name.replace('.json','')}}));selected=0;render();}
+ catch(e){root.innerHTML='<div class="notice">De edities konden niet worden geladen. Controleer je internetverbinding of probeer opnieuw.<br><small>'+esc(e.message)+'</small></div>';}}
+function tick(){const now=new Date(),next=new Date(now);next.setHours(8,0,0,0);if(next<=now)next.setDate(next.getDate()+1);let ms=next-now;const h=Math.floor(ms/36e5);ms%=36e5;const m=Math.floor(ms/6e4);ms%=6e4;const s=Math.floor(ms/1e3);document.getElementById('countdown').textContent=h+'u '+m+'m '+s+'s';}
+document.getElementById('refresh').onclick=load;tick();setInterval(tick,1000);load();setInterval(load,300000);
+</script></body></html>
