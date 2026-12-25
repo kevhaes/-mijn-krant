@@ -55,6 +55,32 @@
             "translation": "bezoekers",
             "language": "Catalaans"
           }
+        },
+        {
+          "title": "Barcelona keurt stroomstootwapens voor de Guardia Urbana goed",
+          "intro": "De gemeenteraad heeft het gebruiksreglement voor 22 Tasers definitief goedgekeurd. PSC, Junts, PP en Vox stemden voor; BComú en ERC tegen. De politie moet jaarlijks worden opgeleid en de inzet wordt met camera's geregistreerd. De uitrol is voorzien voor 2027.",
+          "tag": "Feit",
+          "source": "La Vanguardia",
+          "published_at": "2026-12-23",
+          "url": "https://www.lavanguardia.com/local/barcelona/20261223/11715530/psc-junts-pp-vox-aprueban-reglamento-uso-pistolas-taser-guardia-urbana.html",
+          "vocab": {
+            "term": "descàrrega elèctrica",
+            "translation": "elektrische ontlading",
+            "language": "Catalaans"
+          }
+        },
+        {
+          "title": "Rechter beveelt voorlopige hechtenis voor verdachte met 86 antecedenten",
+          "intro": "Een rechter in Barcelona heeft voorlopige hechtenis bevolen voor een man die op verdenking van winkeldiefstal werd aangehouden. De Guardia Urbana trof hem volgens het dossier aan na een diefstal van kleding en schoenen; het stadsbestuur trad op als private aanklager wegens het risico op herhaling.",
+          "tag": "Feit",
+          "source": "EL PAÍS",
+          "published_at": "2026-12-24",
+          "url": "https://elpais.com/espana/catalunya/2026-12-24/prision-provisional-para-un-ladron-con-86-antecedentes-detenido-en-barcelona.html",
+          "vocab": {
+            "term": "reincidència",
+            "translation": "recidive / herhaling",
+            "language": "Catalaans"
+          }
         }
       ]
     },
@@ -112,6 +138,32 @@
             "translation": "feestdagregeling",
             "language": "Catalaans"
           }
+        },
+        {
+          "title": "Catalonië zoekt juridische uitweg om huurprijsplafonds te behouden",
+          "intro": "Regio's waar huurprijsplafonds gelden zoeken manieren om die te beschermen als een toekomstig PP-Vox-kabinet de nationale Woonwet terugdraait. Catalonië onderzoekt alternatieven, maar de bevoegdheidsverdeling en een arrest van het Grondwettelijk Hof uit 2022 maken een eigen prijsplafond juridisch moeilijk. EL PAÍS meldt dat de huren in Barcelona in twee jaar 4,4% zijn gedaald.",
+          "tag": "Feit",
+          "source": "EL PAÍS",
+          "published_at": "2026-12-25",
+          "url": "https://elpais.com/economia/vivienda/2026-12-25/las-comunidades-que-aplican-los-topes-al-alquiler-buscan-vias-para-blindar-la-medida.html",
+          "vocab": {
+            "term": "topall del lloguer",
+            "translation": "huurprijsplafond",
+            "language": "Catalaans"
+          }
+        },
+        {
+          "title": "Renfe-cijfers tonen zware punctualiteitsproblemen bij Rodalies",
+          "intro": "Volgens het jaaroverzicht van Renfe reed in de periode januari–november gemiddeld slechts 26% van de Rodalies-treinen op tijd; de gemiddelde vertraging bedroeg ongeveer twintig minuten. Decembercijfers zijn nog voorlopig. Het gaat om de jaarlijkse balans, niet om een nieuwe storing op één lijn.",
+          "tag": "Feit",
+          "source": "Nació",
+          "published_at": "2026-12-24",
+          "url": "https://naciodigital.cat/societat/rodalies-ha-circulat-amb-20-minuts-de-retard-de-mitjana-durant-tot-lany.html",
+          "vocab": {
+            "term": "puntualitat",
+            "translation": "stiptheid / punctualiteit",
+            "language": "Catalaans"
+          }
         }
       ]
     },
@@ -167,6 +219,32 @@
           "vocab": {
             "term": "ciberatac",
             "translation": "cyberaanval",
+            "language": "Catalaans"
+          }
+        },
+        {
+          "title": "PP wil snelle investituur, maar Vox houdt de coalitieonderhandelingen open",
+          "intro": "De PP mikt op een investituur van Alberto Núñez Feijóo op 11 of 12 januari. Vox heeft steun voor zijn kandidatuur aangekondigd, maar heeft nog niet beslist of het aan de regering wil deelnemen of steun per dossier wil onderhandelen. Een akkoord over de volledige legislatuur is er nog niet.",
+          "tag": "Feit",
+          "source": "EL PAÍS",
+          "published_at": "2026-12-25",
+          "url": "https://elpais.com/expres/2026-12-25/el-pp-busca-una-investidura-temprana-mientras-vox-negocia-sin-prisas-y-sin-aclarar-si-entrara-en-el-gobierno.html",
+          "vocab": {
+            "term": "investidura",
+            "translation": "benoeming/investituur van de premier",
+            "language": "Spaans"
+          }
+        },
+        {
+          "title": "Oppositie verzet zich tegen voorstel om co-officiële talen uit het Congres te weren",
+          "intro": "PSOE, Frente Amplio en nationalistische fracties bekritiseren het voornemen van PP en Vox om het gebruik van Catalaans, Baskisch en Galicisch in het Congres te verbieden. De PSOE sluit een beroep bij het Grondwettelijk Hof niet uit als de maatregel wordt aangenomen. Het gaat voorlopig om een aangekondigd voorstel, niet om een ingevoerde regel.",
+          "tag": "Feit",
+          "source": "RTVE",
+          "published_at": "2026-12-24",
+          "url": "https://www.rtve.es/play/videos/informativo-24h/oposicion-carga-contra-pp-vox-uso-lenguas-cooficiales/17373503/",
+          "vocab": {
+            "term": "llengües cooficials",
+            "translation": "co-officiële talen",
             "language": "Catalaans"
           }
         }
@@ -246,9 +324,37 @@
             "language": "Spaans"
           },
           "who_is_who": "Antonio Banderas is een Spaanse acteur en regisseur uit Málaga, bekend van onder meer internationale filmrollen en zijn werk in het theater. Hij leidt het Teatro del Soho CaixaBank in zijn geboortestad."
+        },
+        {
+          "title": "Rosalía brengt concertfilm van haar Lux Tour uit op Prime Video",
+          "intro": "De concertfilm van de Lux Tour verschijnt op 25 december om 6.00 uur Spaanse tijd op Amazon Prime Video. De film legt het slotconcert in Miami vast en maakt de tour toegankelijk voor fans die er niet bij konden zijn.",
+          "tag": "Feit",
+          "source": "HuffPost España",
+          "published_at": "2026-12-24",
+          "url": "https://www.huffingtonpost.es/life/cultura/rosalia-arranca-cantar-villancico-lanza-mensaje-cara-cena-nochebuena-ese-plan-f202612.html",
+          "vocab": {
+            "term": "estreno",
+            "translation": "première / release",
+            "language": "Spaans"
+          },
+          "who_is_who": "Rosalía is een Catalaanse zangeres en songwriter uit Sant Esteve Sesrovires. Ze brak internationaal door met haar vernieuwende mix van flamenco, pop en urbanmuziek."
+        },
+        {
+          "title": "Nieuwe filmreleases vullen de Spaanse bioscopen op Kerstdag",
+          "intro": "Op 25 december verschijnen onder meer Jumanji: Mundo abierto en het bijbelse drama Año cero: El nacimiento de Cristo in de Spaanse bioscopen. In Año cero speelt Deva Cassel Maria; de film is geregisseerd door Alejandro Monteverde.",
+          "tag": "Feit",
+          "source": "RTVE",
+          "published_at": "2026-12-23",
+          "url": "https://www.rtve.es/temas/cine/1090/",
+          "vocab": {
+            "term": "estreno en salas",
+            "translation": "bioscooprelease",
+            "language": "Spaans"
+          },
+          "who_is_who": "Deva Cassel is een Frans-Italiaanse actrice en model, dochter van Monica Bellucci en Vincent Cassel. Alejandro Monteverde is een Mexicaanse filmregisseur, bekend van historische en religieuze dramafilms."
         }
       ]
     }
   ],
-  "notes": "Editie van 25 december 2026. De zoekronde leverde minder dan het streefdoel op; er zijn bewust geen berichten bij verzonnen. De editie bevat alleen geselecteerde, controleerbare ontwikkelingen uit 23–25 december. Sommige gemeentelijke/ACN-items verwijzen naar de actuele pers- of nieuwsoverzichtspagina omdat in de zoekresultaten geen stabiele afzonderlijke artikel-URL beschikbaar was. Geen geruchten opgenomen. Items over de huurdersvakbond, de installatie van het Congres, de Copa Nadal en de kersttelevisie uit de vorige editie zijn niet opnieuw opgenomen. Rodalies wordt vermeld als praktische kerstregeling, niet als nieuwe storing."
+  "notes": "Editie van 25 december 2026 (Europe/Madrid). Bestaande editie-inhoud behouden en alleen nieuwe, unieke artikelen toegevoegd na vergelijking met het bestand van vandaag en het centrale archief. De zoekronde leverde onvoldoende substantieel nieuws op voor het streefdoel van 15–25 algemene berichten en 4–6 showbizzberichten; er is niets aangevuld met onbevestigde verhalen of oud nieuws. De showbizzrubriek bevat alleen twee nieuwe, controleerbare ontwikkelingen. Rodalies-punctualiteitscijfers betreffen het jaaroverzicht tot en met november, geen actuele lijnstoring. Het voorstel over co-officiële talen is nog geen aangenomen regel."
 }
