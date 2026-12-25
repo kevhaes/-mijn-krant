@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-25",
+  "sections": [
+    {
+      "name": "Barcelona",
+      "items": [
+        {
+          "title": "Huurders in Gràcia proberen hun eigen woonblokken via een coöperatie te kopen",
+          "intro": "Huurders van twee panden in Gràcia willen samen met wooncoöperatie Sostre Cívic hun voorkooprecht uitoefenen nadat de eigenaar de gebouwen aan een investeerder had verkocht. Ze vragen financiële hulp van de stad; de deadline die in het artikel wordt genoemd is 30 december.",
+          "tag": "Feit",
+          "source": "EL PAÍS",
+          "published_at": "2026-12-25",
+          "url": "https://elpais.com/espana/catalunya/2026-12-25/la-formula-de-unos-inquilinos-de-barcelona-para-evitar-que-les-echen-comprar-su-edificio-con-una-cooperativa.html",
+          "vocab": {
+            "term": "dret de tanteig i retracte",
+            "translation": "voorkoop- en terugkooprecht",
+            "language": "Catalaans"
+          }
+        },
+        {
+          "title": "Stad bereikt akkoord over volgende fases van de overkapping van de Ronda de Dalt",
+          "intro": "De gemeente heeft een akkoord aangekondigd voor fases 3 en 4 tussen de avingudes de Jordà en Can Marcet. Het project omvat geluidsisolatie en ingrepen aan de omliggende woongebouwen.",
+          "tag": "Feit",
+          "source": "Ajuntament de Barcelona",
+          "published_at": "2026-12-23",
+          "url": "https://ajuntament.barcelona.cat/premsa/category/notes-de-premsa/",
+          "vocab": {
+            "term": "cobertura",
+            "translation": "overkapping",
+            "language": "Spaans"
+          }
+        },
+        {
+          "title": "Bewoners kunnen hun AREA-parkeertickets voor 2027 al aanvragen",
+          "intro": "Barcelona heeft de aanvraag van de parkeertickets voor bewoners voor 2027 geopend. De regeling geldt voor bewoners binnen de gereguleerde AREA-parkeerzones.",
+          "tag": "Feit",
+          "source": "Ajuntament de Barcelona",
+          "published_at": "2026-12-23",
+          "url": "https://ajuntament.barcelona.cat/urbanisme-accio-climatica-mobilitat-pla-barris-serveis-urbans/es/actualidad",
+          "vocab": {
+            "term": "estacionamiento",
+            "translation": "parkeren",
+            "language": "Spaans"
+          }
+        },
+        {
+          "title": "Barcelona registreerde 3,6 miljoen bezoeken aan gemeentelijke musea en tentoonstellingscentra",
+          "intro": "Volgens de gemeentelijke cijfers ontvingen de musea en tentoonstellingscentra van Barcelona in 2026 samen 3,6 miljoen bezoekers. Het gaat om een jaarcijfer dat op 24 december werd bekendgemaakt.",
+          "tag": "Feit",
+          "source": "Agència Catalana de Notícies",
+          "published_at": "2026-12-24",
+          "url": "https://www.acn.cat/",
+          "vocab": {
+            "term": "visitants",
+            "translation": "bezoekers",
+            "language": "Catalaans"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Catalonië",
+      "items": [
+        {
+          "title": "Nieuwe overstromingskaarten brengen bijna één miljoen Catalanen in risicogebied",
+          "intro": "De Catalaanse waterdienst ACA voegt elf riviertrajecten met samen 165,3 kilometer toe aan de risicokaarten. De nieuwe analyse schat dat bijna één miljoen mensen in zones met overstromingsrisico wonen; de uitbreiding van de kaart betekent niet automatisch dat overstromingen vaker voorkomen.",
+          "tag": "Feit",
+          "source": "EL PAÍS",
+          "published_at": "2026-12-24",
+          "url": "https://elpais.com/espana/catalunya/2026-12-24/el-aca-actualiza-el-mapa-de-zonas-inundables-ya-son-un-millon-las-personas-que-viven-en-areas-de-riesgo.html",
+          "vocab": {
+            "term": "inundació",
+            "translation": "overstroming",
+            "language": "Catalaans"
+          }
+        },
+        {
+          "title": "Badalona beëindigt staking van de huisvuilophaling na akkoord met FCC",
+          "intro": "Na vier dagen staking heeft het personeel van FCC een akkoord met het bedrijf goedgekeurd. Het voorziet in loon- en arbeidsverbeteringen over drie jaar; de gemeente had tijdens het conflict een noodmaatregel genomen om opgehoopt afval te verwijderen.",
+          "tag": "Feit",
+          "source": "3CatInfo",
+          "published_at": "2026-12-24",
+          "url": "https://www.3cat.cat/3catinfo/contenidors-desbordats-a-badalona-i-brossa-acumulada-en-el-quart-dia-de-vaga/noticia-amp/3446981/",
+          "vocab": {
+            "term": "recollida de residus",
+            "translation": "afvalophaling",
+            "language": "Catalaans"
+          }
+        },
+        {
+          "title": "Meer busritten tussen Girona en de Costa Brava tijdens de feestperiode",
+          "intro": "De Generalitat kondigde 34 extra busritten aan, goed voor 1.972 bijkomende zitplaatsen per dag. De maatregel moet de verbindingen tussen Girona en de kust tijdens de eindejaarsperiode versterken.",
+          "tag": "Feit",
+          "source": "Agència Catalana de Notícies",
+          "published_at": "2026-12-24",
+          "url": "https://www.acn.cat/",
+          "vocab": {
+            "term": "expedicions",
+            "translation": "ritten / vertrekken",
+            "language": "Catalaans"
+          }
+        },
+        {
+          "title": "Rodalies rijdt met aangepaste kerstregeling",
+          "intro": "Van 22 december tot en met 6 januari gelden aangepaste dienstregelingen op meerdere lijnen. Op Kerstdag begint de treindienst rond 7 uur; op R7 rijdt in deze periode geen vervangbus tussen Fabra i Puig en Cerdanyola Universitat.",
+          "tag": "Feit",
+          "source": "Rodalies de Catalunya",
+          "published_at": "2026-12-17",
+          "url": "https://rodalies.gencat.cat/es/detalls/article/12_17_Reduccio_Nadal",
+          "vocab": {
+            "term": "horari festiu",
+            "translation": "feestdagregeling",
+            "language": "Catalaans"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Spanje",
+      "items": [
+        {
+          "title": "Nieuwe sociale en arbeidsmaatregelen verschijnen in het Spaanse staatsblad",
+          "intro": "Het BOE publiceerde de inwerkingtreding van verschillende maatregelen, waaronder de pensioenherwaardering, verlenging van kortingen op openbaar vervoer in 2027 en aanpassingen aan verlofregelingen voor familie en zorg. De precieze voorwaarden verschillen per maatregel.",
+          "tag": "Feit",
+          "source": "EL PAÍS",
+          "published_at": "2026-12-24",
+          "url": "https://elpais.com/economia/2026-12-24/el-boe-activa-los-ultimos-decretos-de-proteccion-social.html",
+          "vocab": {
+            "term": "permiso retribuido",
+            "translation": "betaald verlof",
+            "language": "Spaans"
+          }
+        },
+        {
+          "title": "Felipe VI vraagt in kersttoespraak om meer respect en maatschappelijke samenhang",
+          "intro": "De koning riep op tot een pact voor samenleven en waarschuwde voor polarisatie en verdeeldheid in de nieuwe politieke legislatuur. Het was zijn traditionele kerstboodschap op kerstavond.",
+          "tag": "Feit",
+          "source": "EFE",
+          "published_at": "2026-12-24",
+          "url": "https://efe.com/espana/2026-12-24/texto-integro-mensaje-navidad-felipe-vi/",
+          "vocab": {
+            "term": "convivencia",
+            "translation": "samenleven / maatschappelijke harmonie",
+            "language": "Spaans"
+          }
+        },
+        {
+          "title": "Koning start op 28 december gesprekken met partijen over kandidaat-premier",
+          "intro": "Na de installatie van de nieuwe Cortes ontvangt Felipe VI op 28 en 29 december de partijen die aan de consultatieronde deelnemen. Daarna kan hij een kandidaat voordragen voor de investituur; de uitkomst ligt nog niet vast.",
+          "tag": "Feit",
+          "source": "RTVE",
+          "published_at": "2026-12-24",
+          "url": "https://www.rtve.es/temas/telediario-en-4/10650/",
+          "vocab": {
+            "term": "ronda de consultas",
+            "translation": "consultatieronde",
+            "language": "Spaans"
+          }
+        },
+        {
+          "title": "Datalek bij IT-leverancier van Endesa: klantidentiteitsgegevens buitgemaakt",
+          "intro": "Een leverancier die de digitale ondertekening van Endesa-contracten beheert, werd getroffen door een cyberaanval. Volgens Endesa zijn onder meer namen, DNI-nummers, e-mailadressen en telefoonnummers geraakt, maar geen bankgegevens; de zaak is gemeld aan de Spaanse gegevensbeschermingsautoriteit.",
+          "tag": "Feit",
+          "source": "3CatInfo",
+          "published_at": "2026-12-24",
+          "url": "https://www.3cat.cat/3catinfo/un-proveidor-dendesa-pateix-un-ciberatac-que-exposa-dades-dels-clients-com-el-dni-i-el-telefon/noticia/3446988/",
+          "vocab": {
+            "term": "ciberatac",
+            "translation": "cyberaanval",
+            "language": "Catalaans"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sport & vrije tijd",
+      "items": [
+        {
+          "title": "Barça Femení mikt in 2027 op vijf prijzen in één kalenderjaar",
+          "intro": "Na de vier grote titels van 2026 wil het team de Liga F, Champions League, Copa de la Reina en Supercopa verdedigen. Eind januari neemt Barça bovendien voor het eerst deel aan de FIFA Women's Champions Cup in Miami.",
+          "tag": "Analyse",
+          "source": "Mundo Deportivo",
+          "published_at": "2026-12-24",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266562/2027-frenetico-barca-femenino-busca-repoker-historico.html",
+          "vocab": {
+            "term": "revalidar",
+            "translation": "een titel opnieuw winnen / verdedigen",
+            "language": "Spaans"
+          }
+        },
+        {
+          "title": "Kerstregeling voor Rodalies: let op de eerste treinen op Kerstdag",
+          "intro": "De aangepaste feestdagdienst start op 25 december rond 7 uur. Reizigers moeten de actuele vertrekuren per lijn controleren; de R7 heeft tijdens de kerstperiode geen vervangbus.",
+          "tag": "Feit",
+          "source": "Rodalies de Catalunya",
+          "published_at": "2026-12-17",
+          "url": "https://rodalies.gencat.cat/es/detalls/article/12_17_Reduccio_Nadal",
+          "vocab": {
+            "term": "primer tren",
+            "translation": "eerste trein",
+            "language": "Spaans"
+          }
+        },
+        {
+          "title": "Kerstconcert en tradities in Barcelona: agenda voor 25 en 26 december",
+          "intro": "De stadsagenda vermeldt onder meer uitvoeringen van De Notenkraker vanaf 25 december en het traditionele Concert de Sant Esteve op 26 december in het Palau de la Música Catalana.",
+          "tag": "Feit",
+          "source": "GuiaBCN / Ajuntament de Barcelona",
+          "published_at": "2026-12-24",
+          "url": "https://guia.barcelona.cat/es/agenda-recomenada/la-meva-barcelona",
+          "vocab": {
+            "term": "concert de Sant Esteve",
+            "translation": "Sint-Stefanusconcert (26 december)",
+            "language": "Catalaans"
+          }
+        }
+      ]
+    },
+    {
+      "name": "🎭 Showbizz",
+      "items": [
+        {
+          "title": "Rosalía schenkt gesigneerde balletschoenen aan kerstveiling voor kwetsbare kinderen",
+          "intro": "Rosalía neemt voor het vijfde jaar deel aan de solidariteitsactie Cap Nen Sense Joguina van SER Catalunya. Ze schonk gesigneerde balletschoenen van haar The Lux Tour; de veiling ondersteunt de aankoop van speelgoed voor kinderen uit kwetsbare gezinnen.",
+          "tag": "Feit",
+          "source": "Cadena SER Catalunya",
+          "published_at": "2026-12-24",
+          "url": "https://cadenaser.com/cataluna/2026/12/24/rosalia-cinc-anys-colaborant-amb-el-cap-nen-sense-joguina-sercat/",
+          "vocab": {
+            "term": "subhasta",
+            "translation": "veiling",
+            "language": "Catalaans"
+          },
+          "who_is_who": "Rosalía is een Catalaanse zangeres uit Sant Esteve Sesrovires die internationaal doorbrak met haar mix van flamenco, pop en urban. Cap Nen Sense Joguina is een jaarlijkse solidariteitsactie van SER Catalunya voor kinderen uit gezinnen in kwetsbare situaties."
+        },
+        {
+          "title": "Antonio Banderas lanceert een nieuw kerstconcert in Málaga",
+          "intro": "Het Teatro del Soho CaixaBank brengt van 25 tot en met 28 december een eerste kerstconcertreeks, met Banderas als presentator en artistiek leider. De voorstellingen zijn volgens de organisator al uitverkocht; Banderas wil er mogelijk een jaarlijkse traditie van maken.",
+          "tag": "Feit",
+          "source": "HuffPost España",
+          "published_at": "2026-12-24",
+          "url": "https://www.huffingtonpost.es/life/cultura/banderas-volvera-casa-navidadtiene-nuevo-plan-navidad-quiere-convertirlo-tradicion-agotado-todas-entradas-f202612.html",
+          "vocab": {
+            "term": "entradas agotadas",
+            "translation": "uitverkochte tickets",
+            "language": "Spaans"
+          },
+          "who_is_who": "Antonio Banderas is een Spaanse acteur en regisseur uit Málaga, bekend van onder meer internationale filmrollen en zijn werk in het theater. Hij leidt het Teatro del Soho CaixaBank in zijn geboortestad."
+        }
+      ]
+    }
+  ],
+  "notes": "Editie van 25 december 2026. De zoekronde leverde minder dan het streefdoel op; er zijn bewust geen berichten bij verzonnen. De editie bevat alleen geselecteerde, controleerbare ontwikkelingen uit 23–25 december. Sommige gemeentelijke/ACN-items verwijzen naar de actuele pers- of nieuwsoverzichtspagina omdat in de zoekresultaten geen stabiele afzonderlijke artikel-URL beschikbaar was. Geen geruchten opgenomen. Items over de huurdersvakbond, de installatie van het Congres, de Copa Nadal en de kersttelevisie uit de vorige editie zijn niet opnieuw opgenomen. Rodalies wordt vermeld als praktische kerstregeling, niet als nieuwe storing."
+}
